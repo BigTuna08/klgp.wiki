@@ -1,13 +1,20 @@
 Welcome to the klgp wiki!
 
-This system is composed of two kinds of objects, called Types and Environments (Env).
+This system is composed of three kinds of objects; types, environments and functions. The most important are outlined below.
 
 ## Types 
 - EAType
 - PopType
-- GenoType
-- PhenoType
+- Genotype
+- Phenotype
+- FitType
 
 ## Environments
 - DevelEnv
 - EvalEnv
+
+## Functions
+- develop(Genotype) -> Phenotype
+- evaluate(Phenotype) -> FitType
+- mutate(Genotype) -> Genotype
+- crossover(Genotype, Genotype) -> Genotype
