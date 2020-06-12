@@ -4,7 +4,7 @@ This system is composed of three kinds of objects; types, environments and funct
 
 ## Types 
 - **EAType** 
--- Defines what flow of evolutionary algorithm 
+  -- Defines what flow of evolutionary algorithm 
 - **PopType**
 -- Defines structure for storing current set of individuals, and selecting individuals for mutation/crossover
 - **Genotype**
@@ -20,7 +20,7 @@ This system is composed of three kinds of objects; types, environments and funct
 
 ## Functions
 - develop(Genotype, DevelEnv) -> Phenotype
-** In a basic lgp ea, develop will interpret the genotype as a sequence of instructions, and use these to make predictions about the samples contained in DevelEnv. The phenotype would be the prediction vector, and possibly the length of the program. 
+  ** In a basic lgp ea, develop will interpret the genotype as a sequence of instructions, and use these to make predictions about the samples contained in DevelEnv. The phenotype would be the prediction vector, and possibly the length of the program. 
 - evaluate(Phenotype, EvalEnv) -> FitType
 - mutate(Genotype) -> Genotype
 - crossover(Genotype, Genotype) -> Genotype
