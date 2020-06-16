@@ -1,5 +1,7 @@
 Welcome to the klgp wiki!
 
+# Evolving predictive model
+
 This system is composed of three kinds of objects; types, environments and functions. The most important are outlined below.
 
 ## Types 
