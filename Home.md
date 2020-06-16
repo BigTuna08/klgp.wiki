@@ -22,9 +22,9 @@ This system is composed of three kinds of objects; types, environments and funct
 
 ## Types 
 * **EAType** 
- * Defines the flow of evolutionary algorithm 
+  * Defines the flow of evolutionary algorithm 
 * **PopType**
- * Defines structure for storing current set of individuals, and selecting individuals for mutation/crossover
+  * Defines structure for storing current set of individuals, and selecting individuals for mutation/crossover
 * **Genotype**
  * Defines encoding of an individual
 * **Phenotype**
